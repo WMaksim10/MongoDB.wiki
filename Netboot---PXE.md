@@ -52,7 +52,7 @@ TFTP_OPTIONS="--secure"
 
 `cd /var/www/html/`
 
-`sudo wget [https://releases.ubuntu.com/22.04.4/ubuntu-22.04.4-live-server-amd64.iso`](https://releases.ubuntu.com/22.04.4/ubuntu-22.04.4-live-server-amd64.iso)
+`sudo wget https://releases.ubuntu.com/22.04.4/ubuntu-22.04.4-live-server-amd64.iso`
 
 `sudo mkdir /var/www/html/jammy/`
 
@@ -172,7 +172,7 @@ autoinstall:
 
 `cd /srv/tftp/`
 
-`sudo wget [https://releases.ubuntu.com/23.04/ubuntu-23.04-netboot-amd64.tar.gz`](https://releases.ubuntu.com/23.04/ubuntu-23.04-netboot-amd64.tar.gz)
+`sudo wget https://releases.ubuntu.com/23.04/ubuntu-23.04-netboot-amd64.tar.gz`
 
 `tar -xvf ubuntu-23.04-netboot-amd64.tar.gz  .`
 
