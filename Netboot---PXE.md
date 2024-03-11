@@ -19,6 +19,7 @@
 ### Install apache2
 
 `sudo apt update -y`
+
 `sudo apt install apache2`
 
 ### Install TFTP
@@ -36,11 +37,13 @@ TFTP_OPTIONS="--secure"
 ```
 
 **You also need to create this directory :**
+
 `sudo mkdir /srv/tftp`
 
 `sudo chown -R $USER /srv/tftp`
 
 **Then you need to :**
+
 `sudo systemctl restart tftpd-hpa.service `
 
 `sudo systemctl enable tftpd-hpa.service`
@@ -48,9 +51,13 @@ TFTP_OPTIONS="--secure"
 ### Configure grub / efi
 
 `cd /var/www/html/`
+
 `sudo wget [https://releases.ubuntu.com/22.04.4/ubuntu-22.04.4-live-server-amd64.iso`](https://releases.ubuntu.com/22.04.4/ubuntu-22.04.4-live-server-amd64.iso)
+
 `sudo mkdir /var/www/html/jammy/`
+
 `sudo touch /var/www/html/jammy/user-data /var/www/html/jammy/meta-data`
+
 `sudo nano /var/www/html/jammy/user-data`
 
 **Then paste this :**
@@ -164,11 +171,15 @@ autoinstall:
 ```
 
 `cd /srv/tftp/`
+
 `sudo wget [https://releases.ubuntu.com/23.04/ubuntu-23.04-netboot-amd64.tar.gz`](https://releases.ubuntu.com/23.04/ubuntu-23.04-netboot-amd64.tar.gz)
+
 `tar -xvf ubuntu-23.04-netboot-amd64.tar.gz  .`
 
 `sudo nano /srv/tftp/grub/grub.cfg`
+
 **Paste this :**
+
 ```
 set timeout=30
 
