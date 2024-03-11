@@ -19,6 +19,7 @@
 ### Install apache2
 
 `sudo apt update -y`
+
 `sudo apt install apache2`
 
 ### Install TFTP
@@ -37,10 +38,12 @@ TFTP_OPTIONS="--secure"
 
 **You also need to create this directory :**
 `sudo mkdir /srv/tftp`
+
 `sudo chown -R $USER /srv/tftp`
 
 **Then you need to :**
 `sudo systemctl restart tftpd-hpa.service `
+
 `sudo systemctl enable tftpd-hpa.service`
 
 ### Configure grub / efi
