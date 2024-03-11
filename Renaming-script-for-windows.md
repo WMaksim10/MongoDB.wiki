@@ -25,28 +25,27 @@ $DeviceName = $Country + "-" + $OS + "-" + $SerialNumber
 #Finally, rename the Device
 Rename-Computer -NewName $DeviceName -Force
 ```
-### PS : you could add a line where you give a good exit code if the name is already the same (valid for both methods)
+_**PS : you could add a line where you give a good exit code if the name is already the same (valid for both methods)**_
 
-## How to add this script to intune (as of 07/03/2024):
+### How to add this script to intune (as of 07/03/2024):
 
-
- ## Follow those steps to create a script :
+**Follow those steps to create a script :**
 
 ![Capture d’écran 2024-03-07 à 16.12.59.png](lnkykQnEITVs)
 
 ![Capture d’écran 2024-03-07 à 16.13.21.png](0M9IJxVKP6Wl)
 
 
-## Insert the script to the first box, then select no for the following boxes (the first one allows you to be admin)
+**Insert the script to the first box, then select no for the following boxes (the first one allows you to be admin)**
 
 ![Capture d’écran 2024-03-07 à 16.13.44.png](R4OCjjykxSVw)
 
 
-## After clicking on next, add a group to which the script will be assigned, finally you can click on next and add
+**After clicking on next, add a group to which the script will be assigned, finally you can click on next and add**
 
 ![Capture d’écran 2024-03-07 à 16.13.58.png](O9RQNC7Ocbo1)
 
-## Now you can go and see the status of your script
+**Now you can go and see the status of your script**
 ![Capture d’écran 2024-03-07 à 16.14.39.png](0AkKVmSFZKee)
 
 ![Capture d’écran 2024-03-07 à 16.14.56.png](f02LVziT9v5S)
@@ -54,14 +53,14 @@ Rename-Computer -NewName $DeviceName -Force
 
 
 
-# Same script as above but with Username instead of the Serial Number
+## Second method
 
-## I tried to create a similar script, but with the first letter of the name and his family name instead of the Serial Number. It had issues, but it seemed like I was finishing resolving all the issues I had with the script. Unfortunately I did not have enough time.
+**I tried to create a similar script, but with the first letter of the name and his family name instead of the Serial Number. It had issues, but it seemed like I was finishing resolving all the issues I had with the script. Unfortunately I did not have enough time.**
 
 
-### While I was trying, I find out that I would need two scripts to have all the information.
-### The first one runs using the logged on user credentials, to get the UserPrincipalName, and write it to a file.
-### The second one runs with admin privileges, to change the name of the device, with the information of the above created file.
+**While I was trying, I find out that I would need two scripts to have all the information.
+The first one runs using the logged on user credentials, to get the UserPrincipalName, and write it to a file.
+The second one runs with admin privileges, to change the name of the device, with the information of the above created file.**
 
 ### Here are the scripts :
 
@@ -127,7 +126,7 @@ $DeviceName = $Country + "-" + $OS + "-" + $UserName
 Rename-Computer -NewName $DeviceName -Force
 ```
 
-## Below you have the raw script that I used for testing, the one thing changing,  is that there is a log file created with some information.
+### Below you have the raw script that I used for testing, the one thing changing,  is that there is a log file created with some information.
 
 
 ```
